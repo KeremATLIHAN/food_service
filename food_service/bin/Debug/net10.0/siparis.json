@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "musteriId": 1,
+    "urunler": [
+      {
+        "yemek": {
+          "kategoriId": 1,
+          "id": 2,
+          "adi": "Corba",
+          "fiyat": 90
+        },
+        "adet": 1
+      },
+      {
+        "yemek": {
+          "kategoriId": 2,
+          "id": 7,
+          "adi": "Gavurdagi Salatasi",
+          "fiyat": 150
+        },
+        "adet": 1
+      },
+      {
+        "yemek": {
+          "kategoriId": 3,
+          "id": 14,
+          "adi": "Patlican Kebab",
+          "fiyat": 1300
+        },
+        "adet": 1
+      },
+      {
+        "yemek": {
+          "kategoriId": 6,
+          "id": 24,
+          "adi": "Kunefe",
+          "fiyat": 455
+        },
+        "adet": 2
+      }
+    ],
+    "toplamTutar": 2450,
+    "tarih": "2026-02-27T22:12:45.0090331+03:00",
+    "adres": {
+      "baslik": "Ev",
+      "il": "ISTANBUL",
+      "ilce": "Umraniye",
+      "acikAdres": "site mah. kamuran sok.8/2"
+    },
+    "kart": {
+      "kartSahibi": "Kerem Can ATLIHAN",
+      "kartNo": "123456789",
+      "sonKullanmaTarihi": "12122029",
+      "cvv": "123"
+    }
+  }
+]

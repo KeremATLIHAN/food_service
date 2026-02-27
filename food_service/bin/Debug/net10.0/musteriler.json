@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "adi": "Kerem",
+    "soyadi": "ATLIHAN",
+    "sifre": "kerem",
+    "email": "keremcanatlihan@hotmail.com.tr",
+    "telefon": "5062647473",
+    "adresler": [
+      {
+        "baslik": "Ev",
+        "il": "ISTANBUL",
+        "ilce": "Umraniye",
+        "acikAdres": "site mah. kamuran sok.8/2"
+      }
+    ],
+    "kartlar": [
+      {
+        "kartSahibi": "Kerem Can ATLIHAN",
+        "kartNo": "123456789",
+        "sonKullanmaTarihi": "12122029",
+        "cvv": "123"
+      }
+    ]
+  }
+]

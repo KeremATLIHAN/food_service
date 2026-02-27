@@ -1,0 +1,238 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kerem\\OneDrive\\Desktop\\Visiual Studio\\food_service\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{609F8DBD-1F87-630C-9A3E-2C2CCECB2EFB}|food_service\\food_service.csproj|c:\\users\\kerem\\onedrive\\desktop\\visiual studio\\food_service\\food_service\\musteripanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{609F8DBD-1F87-630C-9A3E-2C2CCECB2EFB}|food_service\\food_service.csproj|solutionrelative:food_service\\musteripanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\kerem\\OneDrive\\Desktop\\Visiual Studio\\food_service\\food_service\\bin\\Debug\\net10.0\\siparis.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:food_service\\bin\\Debug\\net10.0\\siparis.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{609F8DBD-1F87-630C-9A3E-2C2CCECB2EFB}|food_service\\food_service.csproj|c:\\users\\kerem\\onedrive\\desktop\\visiual studio\\food_service\\food_service\\siparis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{609F8DBD-1F87-630C-9A3E-2C2CCECB2EFB}|food_service\\food_service.csproj|solutionrelative:food_service\\siparis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\kerem\\OneDrive\\Desktop\\Visiual Studio\\food_service\\food_service\\bin\\Debug\\net10.0\\musteriler.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:food_service\\bin\\Debug\\net10.0\\musteriler.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{609F8DBD-1F87-630C-9A3E-2C2CCECB2EFB}|food_service\\food_service.csproj|c:\\users\\kerem\\onedrive\\desktop\\visiual studio\\food_service\\food_service\\musteri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{609F8DBD-1F87-630C-9A3E-2C2CCECB2EFB}|food_service\\food_service.csproj|solutionrelative:food_service\\musteri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{609F8DBD-1F87-630C-9A3E-2C2CCECB2EFB}|food_service\\food_service.csproj|c:\\users\\kerem\\onedrive\\desktop\\visiual studio\\food_service\\food_service\\jsonhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{609F8DBD-1F87-630C-9A3E-2C2CCECB2EFB}|food_service\\food_service.csproj|solutionrelative:food_service\\jsonhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{609F8DBD-1F87-630C-9A3E-2C2CCECB2EFB}|food_service\\food_service.csproj|c:\\users\\kerem\\onedrive\\desktop\\visiual studio\\food_service\\food_service\\sepet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{609F8DBD-1F87-630C-9A3E-2C2CCECB2EFB}|food_service\\food_service.csproj|solutionrelative:food_service\\sepet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{609F8DBD-1F87-630C-9A3E-2C2CCECB2EFB}|food_service\\food_service.csproj|c:\\users\\kerem\\onedrive\\desktop\\visiual studio\\food_service\\food_service\\yemek.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{609F8DBD-1F87-630C-9A3E-2C2CCECB2EFB}|food_service\\food_service.csproj|solutionrelative:food_service\\yemek.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{609F8DBD-1F87-630C-9A3E-2C2CCECB2EFB}|food_service\\food_service.csproj|c:\\users\\kerem\\onedrive\\desktop\\visiual studio\\food_service\\food_service\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{609F8DBD-1F87-630C-9A3E-2C2CCECB2EFB}|food_service\\food_service.csproj|solutionrelative:food_service\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\kerem\\OneDrive\\Desktop\\Visiual Studio\\food_service\\food_service\\bin\\Debug\\net10.0\\yemekler.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:food_service\\bin\\Debug\\net10.0\\yemekler.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{609F8DBD-1F87-630C-9A3E-2C2CCECB2EFB}|food_service\\food_service.csproj|c:\\users\\kerem\\onedrive\\desktop\\visiual studio\\food_service\\food_service\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{609F8DBD-1F87-630C-9A3E-2C2CCECB2EFB}|food_service\\food_service.csproj|solutionrelative:food_service\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{609F8DBD-1F87-630C-9A3E-2C2CCECB2EFB}|food_service\\food_service.csproj|c:\\users\\kerem\\onedrive\\desktop\\visiual studio\\food_service\\food_service\\adminpanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{609F8DBD-1F87-630C-9A3E-2C2CCECB2EFB}|food_service\\food_service.csproj|solutionrelative:food_service\\adminpanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{609F8DBD-1F87-630C-9A3E-2C2CCECB2EFB}|food_service\\food_service.csproj|c:\\users\\kerem\\onedrive\\desktop\\visiual studio\\food_service\\food_service\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{609F8DBD-1F87-630C-9A3E-2C2CCECB2EFB}|food_service\\food_service.csproj|solutionrelative:food_service\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "siparis.json",
+              "DocumentMoniker": "C:\\Users\\kerem\\OneDrive\\Desktop\\Visiual Studio\\food_service\\food_service\\bin\\Debug\\net10.0\\siparis.json",
+              "RelativeDocumentMoniker": "food_service\\bin\\Debug\\net10.0\\siparis.json",
+              "ToolTip": "C:\\Users\\kerem\\OneDrive\\Desktop\\Visiual Studio\\food_service\\food_service\\bin\\Debug\\net10.0\\siparis.json",
+              "RelativeToolTip": "food_service\\bin\\Debug\\net10.0\\siparis.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-27T19:13:33.75Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "musteri.cs",
+              "DocumentMoniker": "C:\\Users\\kerem\\OneDrive\\Desktop\\Visiual Studio\\food_service\\food_service\\musteri.cs",
+              "RelativeDocumentMoniker": "food_service\\musteri.cs",
+              "ToolTip": "C:\\Users\\kerem\\OneDrive\\Desktop\\Visiual Studio\\food_service\\food_service\\musteri.cs",
+              "RelativeToolTip": "food_service\\musteri.cs",
+              "ViewState": "AgIAAJQAAAAAAAAAAAAgwK8AAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T19:02:50.796Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "musteriler.json",
+              "DocumentMoniker": "C:\\Users\\kerem\\OneDrive\\Desktop\\Visiual Studio\\food_service\\food_service\\bin\\Debug\\net10.0\\musteriler.json",
+              "RelativeDocumentMoniker": "food_service\\bin\\Debug\\net10.0\\musteriler.json",
+              "ToolTip": "C:\\Users\\kerem\\OneDrive\\Desktop\\Visiual Studio\\food_service\\food_service\\bin\\Debug\\net10.0\\musteriler.json",
+              "RelativeToolTip": "food_service\\bin\\Debug\\net10.0\\musteriler.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-27T19:03:57.851Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "jsonHelper.cs",
+              "DocumentMoniker": "C:\\Users\\kerem\\OneDrive\\Desktop\\Visiual Studio\\food_service\\food_service\\jsonHelper.cs",
+              "RelativeDocumentMoniker": "food_service\\jsonHelper.cs",
+              "ToolTip": "C:\\Users\\kerem\\OneDrive\\Desktop\\Visiual Studio\\food_service\\food_service\\jsonHelper.cs",
+              "RelativeToolTip": "food_service\\jsonHelper.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAgwFoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T21:25:53.255Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AdminPanel.cs",
+              "DocumentMoniker": "C:\\Users\\kerem\\OneDrive\\Desktop\\Visiual Studio\\food_service\\food_service\\AdminPanel.cs",
+              "RelativeDocumentMoniker": "food_service\\AdminPanel.cs",
+              "ToolTip": "C:\\Users\\kerem\\OneDrive\\Desktop\\Visiual Studio\\food_service\\food_service\\AdminPanel.cs",
+              "RelativeToolTip": "food_service\\AdminPanel.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAABcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T20:51:20.48Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "login.cs",
+              "DocumentMoniker": "C:\\Users\\kerem\\OneDrive\\Desktop\\Visiual Studio\\food_service\\food_service\\login.cs",
+              "RelativeDocumentMoniker": "food_service\\login.cs",
+              "ToolTip": "C:\\Users\\kerem\\OneDrive\\Desktop\\Visiual Studio\\food_service\\food_service\\login.cs",
+              "RelativeToolTip": "food_service\\login.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T18:45:14.223Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "yemek.cs",
+              "DocumentMoniker": "C:\\Users\\kerem\\OneDrive\\Desktop\\Visiual Studio\\food_service\\food_service\\yemek.cs",
+              "RelativeDocumentMoniker": "food_service\\yemek.cs",
+              "ToolTip": "C:\\Users\\kerem\\OneDrive\\Desktop\\Visiual Studio\\food_service\\food_service\\yemek.cs",
+              "RelativeToolTip": "food_service\\yemek.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwCMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T20:56:15.985Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Sepet.cs",
+              "DocumentMoniker": "C:\\Users\\kerem\\OneDrive\\Desktop\\Visiual Studio\\food_service\\food_service\\Sepet.cs",
+              "RelativeDocumentMoniker": "food_service\\Sepet.cs",
+              "ToolTip": "C:\\Users\\kerem\\OneDrive\\Desktop\\Visiual Studio\\food_service\\food_service\\Sepet.cs",
+              "RelativeToolTip": "food_service\\Sepet.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAAAGcAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T20:53:19.389Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MusteriPanel.cs",
+              "DocumentMoniker": "C:\\Users\\kerem\\OneDrive\\Desktop\\Visiual Studio\\food_service\\food_service\\MusteriPanel.cs",
+              "RelativeDocumentMoniker": "food_service\\MusteriPanel.cs",
+              "ToolTip": "C:\\Users\\kerem\\OneDrive\\Desktop\\Visiual Studio\\food_service\\food_service\\MusteriPanel.cs",
+              "RelativeToolTip": "food_service\\MusteriPanel.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAAAD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T20:51:57.356Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Siparis.cs",
+              "DocumentMoniker": "C:\\Users\\kerem\\OneDrive\\Desktop\\Visiual Studio\\food_service\\food_service\\Siparis.cs",
+              "RelativeDocumentMoniker": "food_service\\Siparis.cs",
+              "ToolTip": "C:\\Users\\kerem\\OneDrive\\Desktop\\Visiual Studio\\food_service\\food_service\\Siparis.cs",
+              "RelativeToolTip": "food_service\\Siparis.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T20:01:45.378Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Menu.cs",
+              "DocumentMoniker": "C:\\Users\\kerem\\OneDrive\\Desktop\\Visiual Studio\\food_service\\food_service\\Menu.cs",
+              "RelativeDocumentMoniker": "food_service\\Menu.cs",
+              "ToolTip": "C:\\Users\\kerem\\OneDrive\\Desktop\\Visiual Studio\\food_service\\food_service\\Menu.cs",
+              "RelativeToolTip": "food_service\\Menu.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAABsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T21:56:04.661Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "yemekler.json",
+              "DocumentMoniker": "C:\\Users\\kerem\\OneDrive\\Desktop\\Visiual Studio\\food_service\\food_service\\bin\\Debug\\net10.0\\yemekler.json",
+              "RelativeDocumentMoniker": "food_service\\bin\\Debug\\net10.0\\yemekler.json",
+              "ToolTip": "C:\\Users\\kerem\\OneDrive\\Desktop\\Visiual Studio\\food_service\\food_service\\bin\\Debug\\net10.0\\yemekler.json",
+              "RelativeToolTip": "food_service\\bin\\Debug\\net10.0\\yemekler.json",
+              "ViewState": "AgIAAI8AAAAAAAAAAAAswLUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-27T18:41:12.738Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kerem\\OneDrive\\Desktop\\Visiual Studio\\food_service\\food_service\\Program.cs",
+              "RelativeDocumentMoniker": "food_service\\Program.cs",
+              "ToolTip": "C:\\Users\\kerem\\OneDrive\\Desktop\\Visiual Studio\\food_service\\food_service\\Program.cs",
+              "RelativeToolTip": "food_service\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T17:56:24.178Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

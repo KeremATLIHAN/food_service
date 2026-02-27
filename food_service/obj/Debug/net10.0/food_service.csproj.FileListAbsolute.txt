@@ -1,0 +1,14 @@
+C:\Users\kerem\OneDrive\Desktop\Visiual Studio\food_service\food_service\bin\Debug\net10.0\food_service.exe
+C:\Users\kerem\OneDrive\Desktop\Visiual Studio\food_service\food_service\bin\Debug\net10.0\food_service.deps.json
+C:\Users\kerem\OneDrive\Desktop\Visiual Studio\food_service\food_service\bin\Debug\net10.0\food_service.runtimeconfig.json
+C:\Users\kerem\OneDrive\Desktop\Visiual Studio\food_service\food_service\bin\Debug\net10.0\food_service.dll
+C:\Users\kerem\OneDrive\Desktop\Visiual Studio\food_service\food_service\bin\Debug\net10.0\food_service.pdb
+C:\Users\kerem\OneDrive\Desktop\Visiual Studio\food_service\food_service\obj\Debug\net10.0\food_service.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kerem\OneDrive\Desktop\Visiual Studio\food_service\food_service\obj\Debug\net10.0\food_service.AssemblyInfoInputs.cache
+C:\Users\kerem\OneDrive\Desktop\Visiual Studio\food_service\food_service\obj\Debug\net10.0\food_service.AssemblyInfo.cs
+C:\Users\kerem\OneDrive\Desktop\Visiual Studio\food_service\food_service\obj\Debug\net10.0\food_service.csproj.CoreCompileInputs.cache
+C:\Users\kerem\OneDrive\Desktop\Visiual Studio\food_service\food_service\obj\Debug\net10.0\food_service.dll
+C:\Users\kerem\OneDrive\Desktop\Visiual Studio\food_service\food_service\obj\Debug\net10.0\refint\food_service.dll
+C:\Users\kerem\OneDrive\Desktop\Visiual Studio\food_service\food_service\obj\Debug\net10.0\food_service.pdb
+C:\Users\kerem\OneDrive\Desktop\Visiual Studio\food_service\food_service\obj\Debug\net10.0\food_service.genruntimeconfig.cache
+C:\Users\kerem\OneDrive\Desktop\Visiual Studio\food_service\food_service\obj\Debug\net10.0\ref\food_service.dll
